@@ -1,2 +1,5 @@
 cad/.history/
 cad/hackpad.20261220-161335.FCBak
+*.lck
+*.kicad_prl
+*.FCBak
