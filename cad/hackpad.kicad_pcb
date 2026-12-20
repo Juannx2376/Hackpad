@@ -3439,7 +3439,7 @@
 		(embedded_fonts no)
 		(model "C:/Users/DELL/Documents/JD/Uplink/Hackpad/lib/mxstp.stp"
 			(offset
-				(xyz -2.5 -5 4.5)
+				(xyz -2.5 -5 6)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -3720,7 +3720,7 @@
 		(embedded_fonts no)
 		(model "C:/Users/DELL/Documents/JD/Uplink/Hackpad/lib/mxstp.stp"
 			(offset
-				(xyz -2.5 -5 5)
+				(xyz -2.5 -5 6)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -4565,7 +4565,7 @@
 		(embedded_fonts no)
 		(model "C:/Users/DELL/Documents/JD/Uplink/Hackpad/lib/mxstp.stp"
 			(offset
-				(xyz -2.5 -5 4.5)
+				(xyz -2.5 -5 6)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -5138,7 +5138,7 @@
 		(embedded_fonts no)
 		(model "C:/Users/DELL/Documents/JD/Uplink/Hackpad/lib/mxstp.stp"
 			(offset
-				(xyz -2.5 -5 4.5)
+				(xyz -2.5 -5 6)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -5849,7 +5849,7 @@
 		(embedded_fonts no)
 		(model "C:/Users/DELL/Documents/JD/Uplink/Hackpad/lib/mxstp.stp"
 			(offset
-				(xyz -2.5 -5 4.5)
+				(xyz -2.5 -5 6)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -6411,7 +6411,7 @@
 		(embedded_fonts no)
 		(model "C:/Users/DELL/Documents/JD/Uplink/Hackpad/lib/mxstp.stp"
 			(offset
-				(xyz -2.5 -5 5.5)
+				(xyz -2.5 -5 6)
 			)
 			(scale
 				(xyz 1 1 1)

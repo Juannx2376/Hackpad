@@ -1,7 +1,0 @@
-(fp_lib_table
-	(version 7)
-	(lib (name "footprints") (type "KiCad") (uri "C:/Users/DELL/Documents/JD/Uplink/Hackpad/lib/kicad_care_package/footprints.pretty") (options "") (descr ""))
-	(lib (name "MX_Solderable") (type "KiCad") (uri "C:/Users/DELL/Documents/JD/Uplink/Hackpad/lib/MX_V2-main/MX_Solderable.pretty") (options "") (descr ""))
-	(lib (name "OLED") (type "KiCad") (uri "C:/Users/DELL/Documents/JD/Uplink/Hackpad/lib/OLED.pretty") (options "") (descr ""))
-	(lib (name "Rotary_Encoder") (type "KiCad") (uri "C:/Users/DELL/Documents/JD/Uplink/Hackpad/lib/Rotary_Encoder.pretty") (options "") (descr ""))
-)
