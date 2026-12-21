@@ -7,7 +7,7 @@ from kmk.modules.encoder import EncoderHandler
 from kmk.extensions.media_keys import MediaKeys
 from kmk.extensions.display import Display, TextEntry
 from kmk.extensions.display.ssd1306 import SSD1306
-from kmk.extensions.RGB import RGB, AnimationModes
+from kmk.extensions.rgb import RGB, AnimationModes
 
 keyboard = KMKKeyboard()
 knob = EncoderHandler()
@@ -37,7 +37,7 @@ screen = Display(
     width = 128, height = 32,
     entries = [
         TextEntry(text = "Juan :)", x=0, y=0),
-        TextEntry(text = "Music mode", x=0, y=16)
+        TextEntry(text = "Music pad", x=0, y=16)
     ]
 )
 keyboard.extensions.append(screen)

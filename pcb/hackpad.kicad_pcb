@@ -3145,7 +3145,7 @@
 			(uuid "dc63fbfa-2a65-4a47-b139-549a561fbc60")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/DELL/Documents/JD/Uplink/Hackpad/lib/Seeed Studio XIAO RP2040 v26.step"
+		(model "${KIPRJMOD}/../lib/Seeed Studio XIAO RP2040 v26.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3437,7 +3437,7 @@
 			(uuid "31bcc135-e1fa-4cff-9072-4754150ff1fa")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/DELL/Documents/JD/Uplink/Hackpad/lib/mxstp.stp"
+		(model "${KIPRJMOD}/../lib/mxstp.stp"
 			(offset
 				(xyz -2.5 -5 6)
 			)
@@ -3718,7 +3718,7 @@
 			(uuid "092f16eb-637e-4557-b9a1-dea066388da3")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/DELL/Documents/JD/Uplink/Hackpad/lib/mxstp.stp"
+		(model "${KIPRJMOD}/../lib/mxstp.stp"
 			(offset
 				(xyz -2.5 -5 6)
 			)
@@ -3990,7 +3990,7 @@
 			(uuid "4112f78c-71e9-4e8c-86c2-bb58cadc5ae0")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/DELL/Documents/JD/Uplink/Hackpad/lib/OLED_0.91_128x32.stp"
+		(model "${KIPRJMOD}/../lib/OLED_0.91_128x32.stp"
 			(offset
 				(xyz 18.5 -6 3)
 			)
@@ -4563,7 +4563,7 @@
 			(uuid "969b83ff-9340-4e86-946c-34b2adc68274")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/DELL/Documents/JD/Uplink/Hackpad/lib/mxstp.stp"
+		(model "${KIPRJMOD}/../lib/mxstp.stp"
 			(offset
 				(xyz -2.5 -5 6)
 			)
@@ -5136,7 +5136,7 @@
 			(uuid "2b1bf9f4-641e-4072-ab5d-594fab715bea")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/DELL/Documents/JD/Uplink/Hackpad/lib/mxstp.stp"
+		(model "${KIPRJMOD}/../lib/mxstp.stp"
 			(offset
 				(xyz -2.5 -5 6)
 			)
@@ -5555,7 +5555,7 @@
 			(uuid "7bdb7c6b-9337-4451-8750-ea40af030c71")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/DELL/Documents/JD/Uplink/Hackpad/lib/User Library-Encoder EC11E Alps.step"
+		(model "${KIPRJMOD}/../lib/User Library-Encoder EC11E Alps.step"
 			(offset
 				(xyz 7.5 -2.5 0)
 			)
@@ -5847,7 +5847,7 @@
 			(uuid "7858df65-e23c-4354-af39-75f15da51b20")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/DELL/Documents/JD/Uplink/Hackpad/lib/mxstp.stp"
+		(model "${KIPRJMOD}/../lib/mxstp.stp"
 			(offset
 				(xyz -2.5 -5 6)
 			)
@@ -6409,7 +6409,7 @@
 			(uuid "b2362c36-804a-46b5-851f-8727c74abbdb")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/DELL/Documents/JD/Uplink/Hackpad/lib/mxstp.stp"
+		(model "${KIPRJMOD}/../lib/mxstp.stp"
 			(offset
 				(xyz -2.5 -5 6)
 			)
