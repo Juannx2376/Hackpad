@@ -37,7 +37,7 @@ screen = Display(
     width = 128, height = 32,
     entries = [
         TextEntry(text = "Juan :)", x=0, y=0),
-        TextEntry(text = "Music pad", x=0, y=16)
+        TextEntry(text = "MusicPad", x=0, y=16)
     ]
 )
 keyboard.extensions.append(screen)
