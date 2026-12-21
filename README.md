@@ -1,5 +1,5 @@
 # MusicPad
-![MusicPad](images/Assembly.png)
+![MusicPad](images/assembly.png)
 
 Hackpad with functions to listen to music.
 
@@ -93,12 +93,12 @@ I learned to use basic Python, how a diode works, how to make better schematics,
 
 ## Credits & AI disclosure
 
-The footprints I used was from the Hack's Club care packages.
+The footprints I used were from the Hack Club's care packages.
 
-I got them from pages that had similar components.
+I got the 3D models from pages that had similar components.
 
-The firmware is on KMK.
+The firmware uses KMK.
 
 I used as a guide the official Hackpad guide from Hack Club.
 
-I used AI to answer my questions, explain concepts to me, review errors and calculate some measurements for the case but all the project was  by me, I made the schematic and the PCB, I routed it, I made the CAD, I writed the firmware and the README.
+I used AI to answer my questions, explain concepts to me, review errors and calculate some measurements for the case but all the project was  made by me, I made the schematic and the PCB, I routed it, I made the CAD, I wrote the firmware and the README.
