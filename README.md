@@ -101,4 +101,4 @@ The firmware uses KMK.
 
 I used as a guide the official Hackpad guide from Hack Club.
 
-I used AI to answer my questions, explain concepts to me, review errors and calculate some measurements for the case but all the project was  made by me, I made the schematic and the PCB, I routed it, I made the CAD, I wrote the firmware and the README.
+I used AI to answer my questions, explain concepts to me, review errors and calculate some measurements for the case but all the project was made by me, I made the schematic and the PCB, I routed it, I made the CAD, I wrote the firmware and the README.
