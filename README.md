@@ -1,5 +1,5 @@
 # MusicPad
-![MusicPad](images/assembly.png)
+![MusicPad](images/Assembly.png)
 
 Hackpad with functions to listen to music.
 
